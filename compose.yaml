@@ -1,0 +1,19 @@
+services:
+  influxdb:
+    image: influxdb:2
+    ports:
+      - "127.0.0.1:8086:8086"
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: student
+      DOCKER_INFLUXDB_INIT_PASSWORD: local-dev-password-123
+      DOCKER_INFLUXDB_INIT_ORG: school
+      DOCKER_INFLUXDB_INIT_BUCKET: telemetry
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: school-local-dev-token-change-me
+    volumes:
+      - influxdb-data:/var/lib/influxdb2
+      - influxdb-config:/etc/influxdb2
+
+volumes:
+  influxdb-data:
+  influxdb-config:

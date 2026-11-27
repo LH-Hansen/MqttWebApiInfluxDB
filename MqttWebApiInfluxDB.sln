@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MqttConsole", "MqttConsole\MqttConsole.csproj", "{6CD50A6C-FAC7-41DE-AE47-4981FA02D7C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Services", "Services\Services.csproj", "{CC99F9CF-EC85-4C0A-BCFA-CEA3580427D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApiMqtt", "WebApiMqtt\WebApiMqtt.csproj", "{F88222EA-9BCE-41A0-B6CF-00FCD8747736}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6CD50A6C-FAC7-41DE-AE47-4981FA02D7C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CD50A6C-FAC7-41DE-AE47-4981FA02D7C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CD50A6C-FAC7-41DE-AE47-4981FA02D7C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CD50A6C-FAC7-41DE-AE47-4981FA02D7C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CC99F9CF-EC85-4C0A-BCFA-CEA3580427D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CC99F9CF-EC85-4C0A-BCFA-CEA3580427D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CC99F9CF-EC85-4C0A-BCFA-CEA3580427D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CC99F9CF-EC85-4C0A-BCFA-CEA3580427D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F88222EA-9BCE-41A0-B6CF-00FCD8747736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F88222EA-9BCE-41A0-B6CF-00FCD8747736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F88222EA-9BCE-41A0-B6CF-00FCD8747736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F88222EA-9BCE-41A0-B6CF-00FCD8747736}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95DB410D-02A1-46BD-B04B-B562A5EABFD6}
+	EndGlobalSection
+EndGlobal
